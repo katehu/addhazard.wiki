@@ -9,7 +9,7 @@ install.packages("addhazard")
 
 To contribute, 
 1) 
-Go to https://github.com/katehu/addhazard, locate the file you would like to modify## 
+Go to https://github.com/katehu/addhazard, locate the file you would like to modify <br/> 
 Click "fork and edit this file" 
 Edit the file in your web browser
 Click "propose file change"
