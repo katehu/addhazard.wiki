@@ -13,7 +13,7 @@ To contribute, <br/>
 
 Note <br/>
 
-The most updated codes are under the active branch finite <br/>
+The most updated codes are under the active branch [finite](https://github.com/katehu/addhazard/tree/finite) <br/>
 The master branch is a copy of addhazard 1.0.0 
 
 1) <br/>
