@@ -4,7 +4,7 @@ Thank you for being interested in addhazard package.
 
 
 
-To download the package, it is available on cran 
+To download the package, it is available on cran <br/>
 install.packages("addhazard")
 
 To contribute, <br/>
