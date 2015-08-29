@@ -15,6 +15,8 @@ Edit the file in your web browser <br/>
 Click "propose file change" <br/>
 Write a v. brief description of your changes (e.g. fix typos) <br/>
 Click "send pull request" <br/>
+Then I will see your suggested changes and approve them if they are correct 
+
 
 2) you can fork a repo and pull request <br/>
 https://help.github.com/articles/fork-a-repo/ <br/>
