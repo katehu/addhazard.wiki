@@ -7,7 +7,15 @@ Thank you for being interested in addhazard package.
 To download the package, it is available on cran <br/>
 install.packages("addhazard")
 
+
+
 To contribute, <br/>
+
+Note <br/>
+
+The most updated codes are under the active branch finite <br/>
+The master branch is a copy of addhazard 1.0.0 
+
 1) <br/>
 Go to https://github.com/katehu/addhazard, locate the file you would like to modify <br/> 
 Click "fork and edit this file" <br/>
